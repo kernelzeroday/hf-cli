@@ -1,0 +1,15 @@
+[package]
+name = "hf-cli"
+version = "0.1.0"
+edition = "2024"
+description = "Search and browse the Hugging Face model hub from the terminal"
+license = "MIT"
+
+[dependencies]
+clap = { version = "4", features = ["derive"] }
+reqwest = { version = "0.12", features = ["rustls-tls", "json"], default-features = false }
+tokio = { version = "1", features = ["rt-multi-thread", "macros"] }
+serde = { version = "1", features = ["derive"] }
+serde_json = "1"
+owo-colors = "4"
+anyhow = "1"
